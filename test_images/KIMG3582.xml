@@ -1,0 +1,38 @@
+<annotation>
+	<folder>test</folder>
+	<filename>KIMG3582.JPG</filename>
+	<path>~/model/detection-model/data/test/KIMG3582.JPG</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2340</width>
+		<height>4160</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>egg masses</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>267</xmin>
+			<ymin>2371</ymin>
+			<xmax>1085</xmax>
+			<ymax>3993</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>egg masses</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>885</xmin>
+			<ymin>2219</ymin>
+			<xmax>1641</xmax>
+			<ymax>3536</ymax>
+		</bndbox>
+	</object>
+</annotation>

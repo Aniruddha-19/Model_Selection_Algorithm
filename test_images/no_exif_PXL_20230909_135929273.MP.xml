@@ -1,0 +1,38 @@
+<annotation>
+	<folder>test</folder>
+	<filename>no_exif_PXL_20230909_135929273.MP.jpg</filename>
+	<path>~/model/detection-model/data/test/no_exif_PXL_20230909_135929273.MP.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>480</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>adult</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>208</xmin>
+			<ymin>217</ymin>
+			<xmax>258</xmax>
+			<ymax>295</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>egg masses</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>94</xmin>
+			<ymin>98</ymin>
+			<xmax>144</xmax>
+			<ymax>168</ymax>
+		</bndbox>
+	</object>
+</annotation>

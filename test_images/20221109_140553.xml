@@ -1,0 +1,38 @@
+<annotation>
+	<folder>test</folder>
+	<filename>20221109_140553.jpg</filename>
+	<path>~/model/detection-model/data/test/20221109_140553.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>3000</width>
+		<height>4000</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>egg masses</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1089</xmin>
+			<ymin>1287</ymin>
+			<xmax>1860</xmax>
+			<ymax>2408</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>egg masses</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1627</xmin>
+			<ymin>2745</ymin>
+			<xmax>2094</xmax>
+			<ymax>3328</ymax>
+		</bndbox>
+	</object>
+</annotation>

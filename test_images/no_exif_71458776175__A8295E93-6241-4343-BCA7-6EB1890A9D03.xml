@@ -1,0 +1,26 @@
+<annotation>
+	<folder>test</folder>
+	<filename>no_exif_71458776175__A8295E93-6241-4343-BCA7-6EB1890A9D03.jpeg</filename>
+	<path>~/model/detection-model/data/test/no_exif_71458776175__A8295E93-6241-4343-BCA7-6EB1890A9D03.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>480</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>adult</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>210</xmin>
+			<ymin>245</ymin>
+			<xmax>341</xmax>
+			<ymax>348</ymax>
+		</bndbox>
+	</object>
+</annotation>

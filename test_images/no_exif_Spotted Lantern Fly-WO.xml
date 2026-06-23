@@ -1,0 +1,26 @@
+<annotation>
+	<folder>test</folder>
+	<filename>no_exif_Spotted Lantern Fly-WO.jpg</filename>
+	<path>~/model/detection-model/data/test/no_exif_Spotted Lantern Fly-WO.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>426</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>adult</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>121</xmin>
+			<ymin>138</ymin>
+			<xmax>349</xmax>
+			<ymax>337</ymax>
+		</bndbox>
+	</object>
+</annotation>
